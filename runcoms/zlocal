@@ -100,10 +100,6 @@ _complete_invoke() {
 	reply=( $(invoke ${=collection_arg} --complete -- ${words}) )
 }
 
-export METAFLOW_USER=jeff
-export DEV_EC2_INSTANCE_ID=i-0cf628e7da6c08ab6
-export DASHBOARD_EC2_INSTANCE_ID=i-032fe5e234962fb9d
-
 # Stops ctrl+y from suspending processes (ctrl+z still works)
 # This is necessary due to using invoke
 # Found fix here: https://github.com/jonas/tig/issues/214
