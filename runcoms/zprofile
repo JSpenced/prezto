@@ -63,6 +63,9 @@ path=(
   /opt/{homebrew,local}/{,s}bin(N)
   /usr/local/{,s}bin(N)
   $path
+  $HOME/Dropbox/Programs/system-scripts(N)
+  $HOME/.docker/bin(N)
+  /Applications/Visual\ Studio\ Code.app/Contents/Resources/app/bin(N)
 )
 
 #
