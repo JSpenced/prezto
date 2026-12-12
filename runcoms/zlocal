@@ -120,6 +120,4 @@ if type "invoke" > /dev/null; then
   compctl -K _complete_invoke + -f invoke inv
 fi
 
-# vim: set ft=sh :
-
 # END
