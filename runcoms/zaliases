@@ -54,7 +54,6 @@ if type "emacs" > /dev/null; then
   alias emac="nohup emacs -q --no-desktop -l ${HOME}/Programs/scimax/init.el </dev/null >/dev/null 2>&1 &"
   alias emacautosavefind="find . -iname '#*#' -type f -print"
   alias emacautosavedel="find . -iname '#*#' -type f -delete"
-  alias emacdel="find ${HOME}/.emacs_path_backups -mtime +180 -type f -delete"
   alias emacbackprint="find ${HOME}/.emacs_path_backups -mtime +180 -type f -print"
   alias emacbackdel="find ${HOME}/.emacs_path_backups -mtime +180 -type f -delete"
 fi
