@@ -4,7 +4,9 @@
 autoload -U +X bashcompinit && bashcompinit
 
 # setup iterm2 shell integrations if iterm terminal
-if test -e ${HOME}/.iterm2/it2check && ${HOME}/.iterm2/it2check; then
+# Detect iTerm2 from env (LC_TERMINAL is forwarded over ssh/et); it2check reads the tty
+# and swallows input typed at startup, e.g. et -c "tmux -CC ..."
+if [[ "$LC_TERMINAL" == iTerm2 || "$TERM_PROGRAM" == iTerm.app ]]; then
   # This works if using tmux with -CC, but doesn't work with normal tmux so only set on mac
   if [[ "$OSTYPE" == darwin* ]]; then
 	export ITERM_ENABLE_SHELL_INTEGRATION_WITH_TMUX=YES
