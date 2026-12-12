@@ -58,11 +58,6 @@ if type "emacs" > /dev/null; then
   alias emacbackdel="find ${HOME}/.emacs_path_backups -mtime +180 -type f -delete"
 fi
 
-# hub has all the features of git and more for github (alias git=hub if exists)
-if type "hub" > /dev/null; then
-  eval "$(hub alias -s)"
-fi
-
 # Convert pdf
 if type "convert" > /dev/null; then
   alias resizepdfzip="convert -compress Zip -density 150x150"
